@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1d2c">
+  <title>2 anos de nós — Clau e Gigi</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ctext y=%2724%27 font-size=%2724%27 fill=%27%23ef7f8a%27%3E%E2%99%A1%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="stage" aria-label="Livro 3D: 2 anos de nós"></canvas>
+
+  <section class="hero" id="hero">
+    <canvas class="hero-bg" id="heroBg" aria-hidden="true"></canvas>
+    <img class="hero-couple" src="assets/casal-costas.png" alt="Clau e Gigi sentados lado a lado, vistos de costas, a olhar para a cidade ao anoitecer">
+    <svg class="paws" viewBox="0 0 120 300" aria-hidden="true">
+      <defs><g id="paw"><ellipse cx="0" cy="6" rx="9" ry="7.5"/><ellipse cx="-11" cy="-4" rx="3.6" ry="4.8" transform="rotate(-20 -11 -4)"/><ellipse cx="-4" cy="-10" rx="3.6" ry="4.8" transform="rotate(-6 -4 -10)"/><ellipse cx="4" cy="-10" rx="3.6" ry="4.8" transform="rotate(6 4 -10)"/><ellipse cx="11" cy="-4" rx="3.6" ry="4.8" transform="rotate(20 11 -4)"/></g></defs>
+      <use href="#paw" x="88" y="26" transform="rotate(14 88 26) scale(1.25)" opacity=".85"/>
+      <use href="#paw" x="38" y="92" transform="rotate(-12 38 92) scale(1.15)" opacity=".6"/>
+      <use href="#paw" x="92" y="150" transform="rotate(10 92 150) scale(1.2)" opacity=".75"/>
+      <use href="#paw" x="40" y="214" transform="rotate(-8 40 214) scale(1.05)" opacity=".4"/>
+    </svg>
+    <div class="hero-copy">
+      <h1 class="hero-title" aria-label="2 anos de nós">
+        <span class="t-num" data-editable="titleNum">2</span><span class="t-anos" data-editable="titleAnos">anos</span>
+        <span class="t-nos" data-editable="titleNos">de nós</span>
+        <svg class="t-heart" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 52C12 38 6 28 8 19c2-9 15-11 22-1 7-10 20-8 22 1 2 9-4 19-22 33z"/></svg>
+      </h1>
+      <p class="hero-sub" data-editable="heroSub">Uma história que ainda<br>não terminou…</p>
+      <button class="read-btn" id="openBtn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6.5c3.5-2 6.5-2 9-1v13c-2.5-1-5.5-1-9 1-3.5-2-6.5-2-9-1z M12 6.5v13"/></svg>
+        Começar a ler
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <header class="topbar">
+    <a class="brand" href="#" id="brand" aria-label="Início"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 52C12 38 6 28 8 19c2-9 15-11 22-1 7-10 20-8 22 1 2 9-4 19-22 33z"/></svg></a>
+    <nav id="nav" aria-label="Navegação principal">
+      <button data-go="inicio" class="active">Início</button>
+      <button data-go="capitulos">Capítulos</button>
+      <button data-go="memorias">Memórias</button>
+      <button data-go="surpresas">Surpresas</button>
+    </nav>
+    <div class="tools">
+      <button id="musicBtn" class="tool" aria-label="Música ambiente" aria-pressed="false" title="Música ambiente">♫</button>
+      <button id="editBtn" class="tool" aria-label="Modo de edição" aria-pressed="false" title="Editar livro">✎</button>
+      <button id="settingsBtn" class="tool" aria-label="Definições (modo leve)" title="Modo leve">⚙</button>
+    </div>
+  </header>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="loader" id="loader"><span>♡</span></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

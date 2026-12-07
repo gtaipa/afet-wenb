@@ -1,0 +1,30 @@
+2 ANOS DE NÓS — CLAU E GIGI
+================================
+
+COMO ABRIR
+1. Extrai a pasta do ZIP (se estiver compactada).
+2. Abre o ficheiro index.html num navegador atualizado.
+3. O projeto funciona localmente; não precisa de servidor nem de instalação.
+
+COMO PERSONALIZAR
+- Clica no botão do lápis no topo para ativar o modo de edição.
+- Clica nos textos assinalados para os substituir pelas vossas memórias reais.
+- Clica nas molduras do scrapbook para escolher fotografias do teu dispositivo.
+- Abre as cartas em “Surpresas” e adapta o texto ao vosso jeito de falar.
+- Clica no botão de impressão para imprimir ou escolher “Guardar como PDF”.
+- As alterações de texto e fotografias são guardadas no armazenamento local do navegador.
+
+NOTAS IMPORTANTES
+- O texto dos capítulos é um ponto de partida e deve ser personalizado por ti.
+- As fotografias escolhidas ficam neste navegador/dispositivo. Para transferir o livro
+  para outro dispositivo, mantém os ficheiros originais e volta a adicioná-los lá.
+- Para partilhar o site com a Clau através de um link, publica a pasta num alojamento
+  estático (por exemplo, GitHub Pages ou Netlify). A pasta inclui tudo o que é necessário.
+- A tipografia pode ser carregada da Google Fonts quando existe ligação à Internet;
+  sem ligação, o navegador usa tipos de letra de substituição.
+
+ESTRUTURA
+index.html       Página e conteúdo do livro
+style.css        Design responsivo e estilos de impressão
+script.js        Edição, armazenamento, cartas e interações
+assets/          Capa e ilustração do casal

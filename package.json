@@ -1,0 +1,19 @@
+{
+  "name": "2-anos-de-nos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "2 anos de nós — Clau & Gigi: livro 3D interativo",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
